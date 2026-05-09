@@ -9,3 +9,5 @@ edades.append(edad)
 print("Hola")
 print("Probando pull")
 print("Ojala resulte!!! ")
+
+print("Parece que funciono el pull y puden ver los cambios")
